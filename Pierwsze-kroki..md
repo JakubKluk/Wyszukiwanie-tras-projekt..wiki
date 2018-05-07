@@ -2,6 +2,6 @@ Repozytorium jest to jakby wspólny folder, do którego dostęp mają wszyscy cz
 
 1. [Pobranie aplikacji na komputer.](https://github.com/JakubKluk/Wyszukiwanie-tras-projekt./wiki/Pobranie-aplikacji-na-komputer.)
 2. [Commitowanie i pobieranie repozytorium.](https://github.com/JakubKluk/Wyszukiwanie-tras-projekt./wiki/Commitowanie-i-pobieranie-repozytorium.)
-3. Zmiany poprzez aplikację webową.
+3. [Zmiany poprzez aplikację webową.](https://github.com/JakubKluk/Wyszukiwanie-tras-projekt./wiki/Zmiany-poprzez-aplikacj%C4%99-webow%C4%85.)
 4. Problemy i ich rozwiązywanie.
 5. Komentarze i cele.
