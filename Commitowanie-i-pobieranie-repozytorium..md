@@ -1,0 +1,1 @@
+Aby wykonać commit w aplikacji pobranej na komputer należy:
