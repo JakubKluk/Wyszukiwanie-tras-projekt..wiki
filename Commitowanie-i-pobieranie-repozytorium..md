@@ -7,7 +7,7 @@ Aby wykonać commit w aplikacji pobranej na komputer należy:
 - Klikamy Commit to <nazwa brancha>. 
 
 
-Pobieranie repozytorium to czynność dużo prostsza. Wystarczy wybrać w zakładce "Repository" opcję "Pull".
+Pobieranie repozytorium to czynność dużo prostsza. Wystarczy wybrać w zakładce "Repository" opcję "Push".
 
 W razie pytań/problemów kontakt pod adresem klukjakub@gmail.com.
 Dodatkowe informacje na temat commitów i pobierania repozytoriów dostępne są [tutaj](https://help.github.com/desktop/guides/contributing-to-projects/).
