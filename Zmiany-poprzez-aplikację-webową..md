@@ -1,0 +1,2 @@
+Dokonywanie zmian poprzez aplikację webową wygląda następująco:
+- Wchodzimy w naszym repozytorium w zakładkę "Code" i wybieramy "Create New File" aby stworzyć nowy plik, lub klikamy dwukrotnie na już istniejącym pliku aby go edytować. Aby dodać pliki z naszego komputera klikamy na opcję "Upload files" i przeciągamy pliki, które chcemy dodać do okienka, które właśnie się pojawiło.
